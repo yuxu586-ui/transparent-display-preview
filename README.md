@@ -17,5 +17,11 @@ Preview tool for transparent displays with single-screen and synchronized three-
 ## 使用
 解压后用 Edge、Chrome 或 Safari 打开 `index.html`。上传是指本地选择素材，不会联网。外部硬件上墙前，请用真实屏幕核对显示窗口、亮度和观看方向。
 
+### 全屏还是下半区？
+
+- **已排版的单屏画布**：如果文件已经按面板比例排好，画面也已经放在下半部（例如一个上半部为黑色的 3824 × 2000 视频），选「单屏 → 全屏 → 完整显示」来保留原位置。再次选「下半区」会把整张画布缩进下半区，包括原有黑边。
+- **尚未排版的素材**：想让工具把素材置于下半部，选「下半区 → 完整显示」。工具保留比例；比例不匹配时会留边。分辨率本身不能判断素材是否排好版。
+- **三屏**：「画面连续跨屏」把文件视为一条长画面；如果要让每屏显示同一个单屏画布，选「每屏重复同一画面」。
+
 ## Tests
 Run `node test.cjs` to check display geometry, aspect-preserving scaling, and basic controls.
